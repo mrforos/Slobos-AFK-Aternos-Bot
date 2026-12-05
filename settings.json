@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "DomiNetpro1.aternos.me",
+    "ip": "DomiNetpro.aternos.me",
     "port": 20617,
     "version": "1.26.44.3",
     "try-creative": false
